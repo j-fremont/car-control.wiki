@@ -14,34 +14,5 @@ Sur le PC, une app React :
 - qui récupère et affiche l'image récuperée via le service.
 - qui donne des contrôles pour appeler les services de commande des moteurs.
 
-Le plus, récupérer la télécommande PS4 au lieu des contrôles de l'app React.
-
-## Préparation et échauffement
-
-Exploration de la GPIO du Raspberry, avec le blink d'une led.
-
-### Flash d'une carte SD avec une image Raspbian
-
-
-### Quelques tests du GPIO du Rpi en C
-
-
-### Quelques tests du GPIO du Rpi en Python
-
-Raison : choix d'un serveur Flask, donc passage du C au Python.
-
-
-### Installation des utilitaires pour la webcam
-
-On installe maintenant quelques utilitaires pour la webcam sur le Raspberry.
-
-
-### Connexion du Raspberry en wifi
-
-
-### Contrôle des moteurs de la voiture à partir du Raspberry
-
-### Récuperation d'une télécommande de PS4
-
-Connexion de la TC sur un port USB, elle est vue sur /dev/hidraw1.
+Récuperation d'une télécommande de PS4 : connexion de la TC sur un port USB, elle est vue sur /dev/hidraw1.
 
