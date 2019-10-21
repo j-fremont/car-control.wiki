@@ -1,4 +1,4 @@
-Welcome to the car-control wiki
+# Welcome to the car-control wiki
 
 L'objectif est de récupérer une voiture télécommandée et de la piloter à distance via une app web.
 
