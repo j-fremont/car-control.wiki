@@ -1,5 +1,3 @@
-# Welcome to the car-control wiki
-
 L'objectif est de récupérer une voiture télécommandée et de la piloter à distance via une app web.
 
 Matériel : une voiture télécommandée HS (moteurs bons mais chip TX-RX douteux), un Raspberry, une webcam, un dongle wifi.
@@ -27,42 +25,6 @@ Exploration de la GPIO du Raspberry, avec le blink d'une led.
 
 ### Quelques tests du GPIO du Rpi en C
 
-Sur une carte SD Raspbian, récupérer la librairie C WiringPi.
-
-```
-$ ssh pi@192.168.1.62
-[raspberrypi]$ git clone git://git.drogon.net/wiringPi
-[raspberrypi]$ cd wiringPi
-[raspberrypi]$ git pull origin
-[raspberrypi]./build
-```
-
-Code de blink.c
-```
-#include "../wiringPi/wiringPi/wiringPi.h"
-
-int main (void)
-{
-  wiringPiSetup() ;
-  pinMode(0, OUTPUT) ;
-  for (;;)
-  {
-    digitalWrite(0, HIGH);
-    delay(500) ;
-    digitalWrite(0, LOW);
-    delay(500) ;
-  }
-  return 0 ;
-}
-```
-
-```
-[raspberrypi]$ gcc blink.c -pthread -lwiringPi -lcrypt -lm -lrt -o blink
-```
-
-Cablage (une led + 1 resistance 220ohm, voir le blink déjà utilisé avec l'Arduino starter kit).
-
-Mappging des PIN du Rpi avec celles de wiringPi sur __http://wiringpi.com/pins/__.
 
 ### Quelques tests du GPIO du Rpi en Python
 
