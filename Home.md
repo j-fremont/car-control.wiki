@@ -35,56 +35,6 @@ Raison : choix d'un serveur Flask, donc passage du C au Python.
 
 On installe maintenant quelques utilitaires pour la webcam sur le Raspberry.
 
-#### Pour lire une image
-
-Installation de fswebcam.
-```
-$ sudo apt-get install fswebcam
-```
-
-Capture d'une image.
-```
-$ fswebcam -r 640x480 --no-banner /tmp/image.jpg
-```
-
-Capture d'une image en boucle (toutes les 2 secondes).
-```
-$ fswebcam -r 640x480 --no-banner /tmp/image.jpg -l2
-```
-
-Parfois, la capture part en erreur avec :
-```
-VIDIOC_STREAMON...
-Unable to use mmap
-```
-Débrancher/rebrancher la webcam corrige le problème (__https://www.raspberrypi.org/forums/viewtopic.php?t=13360__).
-Peut-être une solution plus pérenne sur __https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=35689&p=300710&hilit=bandwidth+quirk#p300710__. Pas testé.
-
-#### Pour la video (à priori pas utilisé pour ce projet)
-
-Installation de ffmpeg.
-```
-$ sudo apt-get install ffmpeg
-```
-
-Capture d'une video.
-```
-$ ffmpeg -t 120 -f v4l2 -framerate 25 -video_size 640x80 -i /dev/video0 output.mkv
-```
-
-#### Pour la video live (à priori pas utilisé pour ce projet)
-
-Ou alors trouver le moyen de récupérer le flux vidéo côté PC... A voir.
-
-Installation de mplayer.
-```
-$ sudo apt-get install mplayer
-```
-
-Capture d'une video.
-```
-$ mplayer tv:// -tv driver=v4l2
-```
 
 ### Connexion du Raspberry en wifi
 
