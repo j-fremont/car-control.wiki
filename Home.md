@@ -1,5 +1,7 @@
 L'objectif est de récupérer une voiture télécommandée et de la piloter à distance via une app web.
 
+![pictures/schema.png](https://github.com/j-fremont/car-control/blob/master/pictures/schema.png)
+
 Matériel : une voiture télécommandée HS (moteurs bons mais chip TX-RX douteux), un Raspberry, une webcam, un dongle wifi.
 
 Sur la voiture : Rpi, camera, motorshield (moteur), servo-moteur (direction).
